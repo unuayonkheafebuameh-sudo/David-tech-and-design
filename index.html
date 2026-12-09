@@ -7,219 +7,236 @@
 <meta name="description" content="David Tech and Design offers website design, graphic design, video editing, typing and document services, and printing. Design That Speaks.">
 <meta property="og:title" content="David Tech and Design">
 <meta property="og:description" content="Creative Solutions. Digital Excellence.">
+<meta property="og:site_name" content="David Tech and Design">
+<meta name="theme-color" content="#050608">
+<link rel="icon" type="image/png" href="/favicon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"David Tech and Design","alternateName":["David Tech & Design"],"url":"https://david-tech-and-design.unuayonkheafebuameh.workers.dev/"}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
-:root{--navy:#14213D;--white:#fff;--blue:#3B82F6;--bg:#F8FAFC;--text:#334155;--line:#E2E8F0;
---head:'Sora','Segoe UI',Arial,sans-serif;--body:'Source Sans 3','Segoe UI',Arial,sans-serif}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{font-family:var(--body);color:var(--text);background:var(--bg);line-height:1.65;font-size:17px}
-h1,h2,h3{font-family:var(--head);color:var(--navy);line-height:1.2}
-a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:12px}
-.lead{max-width:60ch;margin-bottom:36px}
-.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer;font:600 1rem var(--body);transition:background .2s,color .2s}
-.btn:hover{background:#2563EB;border-color:#2563EB}
-.btn.alt{background:transparent;color:#fff;border-color:#fff}
-.btn.alt:hover{background:#fff;color:var(--navy)}
-.btn.out{background:transparent;color:var(--blue)}
-.btn.out:hover{background:var(--blue);color:#fff}
-.btn.sm{padding:9px 18px;font-size:.95rem}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-/* nav */
-header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
-.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font:800 1rem var(--head);text-decoration:none;color:#fff}
-nav ul{display:flex;gap:26px;list-style:none;padding:0}
-nav a{text-decoration:none;color:#cbd5e1;font-weight:600}
-nav a:hover,nav a.on{color:#fff}
+:root{--blue:#168cff;--lb:#39baff;--bg:#050608;--panel:#0c1019;--alt:#090c12;--line:#1a2332;--gray:#999da8}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:#fff;font-family:'Inter','Segoe UI',Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--lb);outline-offset:3px}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(5,6,8,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{height:76px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:800;letter-spacing:-1px}
+.logo i{font-style:normal;color:var(--blue)}
+.logo img{height:40px;width:auto;max-width:160px;object-fit:contain}
+nav ul{display:flex;gap:32px}
+nav a{color:#b9bdc7;font-size:13px;transition:.3s}
+nav a:hover,nav a.on{color:var(--lb)}
+.navbtn{padding:12px 20px;border:1px solid rgba(255,255,255,.3);border-radius:30px;font-size:13px;transition:.3s}
+.navbtn:hover{background:var(--blue);border-color:var(--blue)}
 #menu{display:none;background:none;border:0;color:#fff;font-size:1.7rem;cursor:pointer}
-@media(max-width:760px){
-#menu{display:block}
-nav ul{display:none;position:absolute;top:64px;left:0;right:0;background:var(--navy);flex-direction:column;gap:0;padding:8px 20px 16px}
-nav ul.open{display:flex}
-nav li a{display:block;padding:12px 0}}
+/* buttons */
+.pb,.sb{display:inline-block;padding:15px 26px;border-radius:4px;font:600 13px 'Inter',sans-serif;cursor:pointer;transition:.3s;color:#fff}
+.pb{background:var(--blue);border:1px solid var(--blue)}
+.pb:hover{background:#006bd6;transform:translateY(-3px)}
+.sb{border:1px solid rgba(255,255,255,.25);background:none}
+.sb:hover{border-color:var(--blue);color:var(--lb)}
+.ln{color:var(--lb);font-size:12px;font-weight:600}
+.ln:hover{text-decoration:underline}
 /* hero */
-.hero{background:var(--navy);color:#fff;padding:88px 0 96px}
-.hero .name{font:700 .95rem var(--head);color:#93C5FD;margin-bottom:18px}
-.hero h1{color:#fff;font-size:clamp(2.3rem,7vw,4.2rem);max-width:15ch;margin-bottom:20px}
-.hero p{max-width:56ch;color:#cbd5e1;font-size:1.15rem;margin-bottom:32px}
-.hero .row{display:flex;gap:14px;flex-wrap:wrap}
-/* about */
-.about{background:#fff}
-.about p{max-width:68ch;margin-bottom:16px}
-/* cards */
-.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column}
-.card:hover{border-color:var(--blue)}
-.card svg{width:30px;height:30px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
-.card h3{font-size:1.15rem;margin-bottom:8px}
-.card ul{margin:12px 0 20px 18px;font-size:.97rem}
-.card .btn{margin-top:auto;align-self:flex-start}
-/* portfolio */
-.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
-.filters button{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font:600 .95rem var(--body);color:var(--navy);cursor:pointer}
-.filters button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
-.proj{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
-.shot{aspect-ratio:4/3;background:#E2E8F0;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;color:#64748b;font-size:.95rem;overflow:hidden}
+.hero{min-height:calc(100vh - 76px);position:relative;display:flex;align-items:center;padding:90px 8% 110px;overflow:hidden;
+background:radial-gradient(circle at 80% 30%,rgba(22,140,255,.25),transparent 55%),url("hero-bg.jpg") center/cover no-repeat,#050608}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.92),rgba(0,0,0,.7) 45%,rgba(0,0,0,.15))}
+.hc{position:relative;z-index:2;max-width:750px}
+.intro{color:#b9c1d0;font-size:11px;letter-spacing:3px;margin-bottom:28px}
+.dot{display:inline-block;width:8px;height:8px;background:#20b9ff;border-radius:50%;margin-right:10px;box-shadow:0 0 12px #20b9ff}
+.hero h1{font-size:clamp(46px,7vw,92px);font-weight:800;line-height:1.05;letter-spacing:-4px}
+.hero h1 span,.h span{color:var(--lb)}
+.hero p.d{color:#aeb4c1;font-size:15px;line-height:1.9;max-width:500px;margin-top:24px}
+.btns{display:flex;gap:15px;margin-top:34px;flex-wrap:wrap}
+.hb{position:absolute;bottom:32px;left:8%;right:8%;display:flex;justify-content:space-between;gap:10px;color:#777f8e;font-size:10px;letter-spacing:2px;z-index:2}
+/* sections */
+.sec{padding:110px 8%}
+.label{color:var(--lb);font-size:11px;letter-spacing:3px;margin-bottom:30px}
+.h{font-size:clamp(34px,5vw,60px);font-weight:800;line-height:1.1;letter-spacing:-2px;margin-bottom:44px}
+.about{display:grid;grid-template-columns:1fr 1.5fr;gap:60px;background:var(--alt)}
+.about p{color:var(--gray);font-size:14px;line-height:2;margin-bottom:18px;max-width:650px}
+.stats{display:flex;gap:70px;margin-top:40px}
+.stats h3{color:var(--lb);font-size:40px}
+.stats p{font-size:12px;margin:6px 0 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);padding:32px 26px;display:flex;flex-direction:column;transition:.3s}
+.card:hover{border-color:var(--blue);transform:translateY(-6px)}
+.card .top{display:flex;justify-content:space-between;align-items:center;color:var(--lb);font-size:12px}
+.card svg{width:26px;height:26px;stroke:var(--lb);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:19px;margin:28px 0 12px}
+.card p{color:var(--gray);font-size:13px;line-height:1.8}
+.card ul{margin:14px 0 6px 16px;list-style:disc;color:var(--gray);font-size:13px}
+.card .ln{margin-top:auto;padding-top:20px}
+.pf{background:var(--alt)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.filters button{padding:10px 18px;border-radius:30px;border:1px solid var(--line);background:none;color:#b9bdc7;font:600 12px 'Inter',sans-serif;cursor:pointer;transition:.3s}
+.filters button.on,.filters button:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.proj{background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden;transition:.3s}
+.proj:hover{border-color:var(--blue)}
+.shot{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;color:#aeb4c1;font-size:13px;overflow:hidden;background:linear-gradient(135deg,#061b39,#0879d9,#030a18)}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
-.proj .info{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.proj .info .btn{margin-top:auto;align-self:flex-start}
-.proj h3{font-size:1.05rem}
+.info{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.info h3{font-size:17px}
+.info p{color:var(--gray);font-size:13px}
+.info .ln{margin-top:auto;padding-top:10px}
 .hide{display:none!important}
-/* why */
-.why{background:#fff}
-.why .card{background:var(--bg)}
-/* cta */
-.cta{background:var(--navy);color:#fff;text-align:center}
-.cta h2{color:#fff}
-.cta p{max-width:50ch;margin:0 auto 28px;color:#cbd5e1}
-/* contact */
-.cols{display:grid;gap:40px;grid-template-columns:1fr 1fr}
-@media(max-width:760px){.cols{grid-template-columns:1fr}}
-.list{list-style:none;padding:0;display:grid;gap:14px}
-.list b{display:block;color:var(--navy);font-family:var(--head);font-size:.95rem}
-.list a{color:var(--blue);font-weight:600}
-form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;display:grid;gap:16px}
-label{font-weight:600;color:var(--navy);display:grid;gap:6px;font-size:.97rem}
-input,select,textarea{font:1rem var(--body);padding:12px;border:1px solid #CBD5E1;border-radius:10px;width:100%;background:#fff}
+.cta{text-align:center;background:radial-gradient(ellipse at center,rgba(0,100,220,.15),transparent 65%),#050608}
+.cta .h{margin-bottom:20px;letter-spacing:-3px}
+.cta p{color:var(--gray);margin:0 auto 32px;font-size:14px;max-width:48ch}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.list{display:grid;gap:20px;align-content:start}
+.list b{display:block;color:var(--lb);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-bottom:2px}
+.list a{font-weight:600}
+.list a:hover{color:var(--lb)}
+form{background:var(--panel);border:1px solid var(--line);padding:28px;display:grid;gap:16px}
+label{display:grid;gap:6px;font-size:13px;font-weight:600;color:#cbd5e1}
+input,select,textarea{width:100%;padding:13px;background:var(--bg);border:1px solid var(--line);border-radius:6px;color:#fff;font:14px 'Inter',sans-serif}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none}
 textarea{min-height:110px;resize:vertical}
-.err{color:#B91C1C;font-size:.9rem;font-weight:400;min-height:1em}
-.msg{padding:12px;border-radius:10px;font-size:.95rem}
-.msg.ok{background:#DCFCE7;color:#14532D}
-.note{font-size:.88rem;color:#64748b}
-/* footer */
-footer{background:var(--navy);color:#cbd5e1;padding:48px 0 24px;font-size:.95rem}
-footer .fg{display:grid;gap:32px;grid-template-columns:2fr 1fr 1fr 1fr}
-@media(max-width:760px){footer .fg{grid-template-columns:1fr 1fr}footer .fg>div:first-child{grid-column:1/-1}}
-footer h4{font-family:var(--head);color:#fff;margin-bottom:10px;font-size:.95rem}
-footer ul{list-style:none;padding:0;display:grid;gap:6px}
-footer a{text-decoration:none}footer a:hover{color:#fff}
-footer .copy{border-top:1px solid #334155;margin-top:32px;padding-top:18px;font-size:.88rem}
+.err{color:#ff8b9a;font-size:12px;font-weight:400;min-height:1em}
+.msg{padding:12px;border-radius:6px;font-size:13px}
+.msg.ok{background:#0b2d1d;color:#8bf0bd}
+.msg.bad{background:#351a27;color:#ffb3c0}
+.note{font-size:12px;color:#777f8e}
+footer{padding:60px 8% 30px;border-top:1px solid var(--line);color:var(--gray);font-size:13px}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font-size:13px;margin-bottom:12px}
+footer ul{display:grid;gap:8px}
+footer a:hover{color:var(--lb)}
+.copy{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:11px}
+@media(max-width:900px){.about,.cols{grid-template-columns:1fr;gap:30px}}
+@media(max-width:760px){
+.nav{padding:0 6%;height:70px}
+#menu{display:block}.navbtn{display:none}
+nav ul{display:none;position:absolute;top:70px;left:0;right:0;background:#050608;flex-direction:column;gap:0;padding:8px 6% 16px;border-bottom:1px solid var(--line)}
+nav ul.open{display:flex}
+nav li a{display:block;padding:12px 0;font-size:14px}
+.hero{padding:70px 6% 100px}.hero h1{letter-spacing:-3px}
+.hb{left:6%;right:6%;font-size:8px;letter-spacing:1px}
+.sec{padding:80px 6%}
+.stats{gap:40px}
+.fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 
 <header>
- <div class="wrap nav">
-<a class="logo" href="#home" style="display:flex;align-items:center;gap:10px"><img id="logoImg" alt="David Tech and Design logo" hidden style="height:40px;width:auto;max-width:160px;object-fit:contain"><span id="logoText">DAVID TECH AND DESIGN</span></a>
-  <button id="menu" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+ <div class="nav">
+  <a class="logo" href="#home"><img id="logoImg" alt="David Tech and Design logo" hidden><span id="logoText">DAVID<i>.</i></span></a>
   <nav aria-label="Main"><ul id="links">
    <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
    <li><a href="#services">Services</a></li><li><a href="#portfolio">Portfolio</a></li>
    <li><a href="#contact">Contact</a></li>
   </ul></nav>
+  <a class="navbtn" href="#contact">Let's Talk ↗</a>
+  <button id="menu" aria-label="Open menu" aria-expanded="false">&#9776;</button>
  </div>
 </header>
 
 <main>
 <section class="hero" id="home">
- <div class="wrap">
-  <p class="name">DAVID TECH AND DESIGN</p>
-  <h1>Creative Solutions. Digital Excellence.</h1>
-  <p>We help businesses, brands, and individuals present themselves professionally through creative designs, modern websites, and engaging video content.</p>
-  <div class="row">
-   <a class="btn" href="#services">Explore Our Services</a>
-   <a class="btn alt" href="#portfolio">View Our Work</a>
-  </div>
+ <div class="hc">
+  <p class="intro"><span class="dot"></span>DAVID TECH AND DESIGN</p>
+  <h1>Designing<br><span>Digital</span> Experiences.</h1>
+  <p class="d">We help businesses, brands, and individuals present themselves professionally through creative designs, modern websites, and engaging video content.</p>
+  <div class="btns"><a class="pb" href="#services">Explore Our Services ↗</a><a class="sb" href="#portfolio">View Our Work</a></div>
  </div>
+ <div class="hb"><span>BASED IN NIGERIA</span><span>DESIGN THAT SPEAKS.</span></div>
 </section>
 
-<section class="about" id="about">
- <div class="wrap">
-  <h2>Who We Are</h2>
+<section class="sec about" id="about">
+ <div class="label">01 / ABOUT US</div>
+ <div>
+  <h2 class="h">Turning ideas into <span>digital reality.</span></h2>
   <p>David Tech and Design is a creative digital service business providing solutions that help individuals, businesses, and organizations communicate effectively, establish a professional presence, and bring their ideas to life.</p>
   <p>From website development to graphic design and video editing, we focus on delivering creative solutions tailored to each client's needs.</p>
- </div>
-</section>
-
-<section id="services">
- <div class="wrap">
-  <h2>What We Do</h2>
-  <p class="lead">Five services, each tailored to what you need.</p>
-  <div class="grid" id="serviceGrid"></div>
- </div>
-</section>
-
-<section id="portfolio" style="background:#fff">
- <div class="wrap">
-  <h2>Our Recent Works</h2>
-  <p class="lead">Explore selected projects that demonstrate our creativity and commitment to quality.</p>
-  <div class="filters" id="filters">
-   <button class="on" data-f="all">All Projects</button>
-   <button data-f="Websites">Websites</button>
-   <button data-f="Graphic Design">Graphic Design</button>
-   <button data-f="Video Editing">Video Editing</button>
+  <div class="stats">
+   <div><h3>60+</h3><p>Businesses reached</p></div>
+   <div><h3>05+</h3><p>Creative services</p></div>
   </div>
-  <div class="grid" id="projGrid"></div>
  </div>
 </section>
 
-<section class="why">
- <div class="wrap">
-  <h2>Why Work With Us?</h2>
-  <p class="lead">What you can expect when we work together.</p>
-  <div class="grid" id="whyGrid"></div>
- </div>
+<section class="sec" id="services">
+ <div class="label">02 / WHAT WE DO</div>
+ <h2 class="h">What <span>We Do.</span></h2>
+ <div class="cards" id="serviceGrid"></div>
 </section>
 
-<section class="cta">
- <div class="wrap">
-  <h2>Let's Bring Your Ideas to Life.</h2>
-  <p>Have a project in mind? Let's discuss your needs and find the right creative solution for you.</p>
-  <a class="btn" id="startBtn" href="#" target="_blank" rel="noopener noreferrer">Start a Project</a>
+<section class="sec pf" id="portfolio">
+ <div class="label">03 / SELECTED WORKS</div>
+ <h2 class="h">Our Recent <span>Works.</span></h2>
+ <div class="filters" id="filters">
+  <button class="on" data-f="all">All Projects</button>
+  <button data-f="Websites">Websites</button>
+  <button data-f="Graphic Design">Graphic Design</button>
+  <button data-f="Video Editing">Video Editing</button>
  </div>
+ <div class="cards" id="projGrid"></div>
 </section>
 
-<section id="contact">
- <div class="wrap">
-  <h2>Get In Touch</h2>
-  <p class="lead">Message us on WhatsApp, call, or send your project details below.</p>
-  <div class="cols">
-   <ul class="list" id="contactList"></ul>
-   <form id="form" novalidate>
-    <label>Full Name<input id="fName" autocomplete="name" required><span class="err" id="eName"></span></label>
-    <label>Email or Phone Number<input id="fContact" autocomplete="off" required><span class="err" id="eContact"></span></label>
-    <label>Service Required<select id="fService" required></select><span class="err" id="eService"></span></label>
-    <label>Project Description<textarea id="fDesc" required></textarea><span class="err" id="eDesc"></span></label>
-    <button class="btn" type="submit">Send via WhatsApp</button>
-    <div id="result" role="status"></div>
-    <p class="note">This form has no email backend. Submitting opens WhatsApp with your details filled in, so you can send them to us directly.</p>
-   </form>
-  </div>
+<section class="sec">
+ <div class="label">04 / WHY WORK WITH US</div>
+ <h2 class="h">Why Work <span>With Us?</span></h2>
+ <div class="cards" id="whyGrid"></div>
+</section>
+
+<section class="sec cta">
+ <div class="label">05 / START A PROJECT</div>
+ <h2 class="h">Let's Bring Your Ideas to <span>Life.</span></h2>
+ <p>Have a project in mind? Let's discuss your needs and find the right creative solution for you.</p>
+ <a class="pb" id="startBtn" href="#" target="_blank" rel="noopener noreferrer">Start a Project ↗</a>
+</section>
+
+<section class="sec" id="contact" style="background:var(--alt)">
+ <div class="label">06 / GET IN TOUCH</div>
+ <h2 class="h">Get In <span>Touch.</span></h2>
+ <div class="cols">
+  <ul class="list" id="contactList"></ul>
+  <form id="form" novalidate>
+   <label>Full Name<input id="fName" autocomplete="name" required><span class="err" id="eName"></span></label>
+   <label>Email or Phone Number<input id="fContact" autocomplete="off" required><span class="err" id="eContact"></span></label>
+   <label>Service Required<select id="fService" required></select><span class="err" id="eService"></span></label>
+   <label>Project Description<textarea id="fDesc" required></textarea><span class="err" id="eDesc"></span></label>
+   <button class="pb" type="submit">Send via WhatsApp ↗</button>
+   <div id="result" role="status"></div>
+   <p class="note">This form has no email backend. Submitting opens WhatsApp with your details filled in, so you can send them to us directly.</p>
+  </form>
  </div>
 </section>
 </main>
 
 <footer>
- <div class="wrap">
-  <div class="fg">
-   <div><h4>DAVID TECH AND DESIGN</h4><p>Design That Speaks.</p></div>
-   <div><h4>Navigate</h4><ul>
-    <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
-    <li><a href="#services">Services</a></li><li><a href="#portfolio">Portfolio</a></li>
-    <li><a href="#contact">Contact</a></li></ul></div>
-   <div><h4>Services</h4><ul id="footServices"></ul></div>
-   <div><h4>Social</h4><ul id="footSocial"></ul></div>
-  </div>
-  <p class="copy">&copy; <span id="year"></span> David Tech and Design. All rights reserved.</p>
+ <div class="fg">
+  <div><a class="logo" href="#home">DAVID<i>.</i></a><p style="margin-top:10px">Design That Speaks.</p></div>
+  <div><h4>Navigate</h4><ul>
+   <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li>
+   <li><a href="#portfolio">Portfolio</a></li><li><a href="#contact">Contact</a></li></ul></div>
+  <div><h4>Services</h4><ul id="footServices"></ul></div>
+  <div><h4>Social</h4><ul id="footSocial"></ul></div>
  </div>
+ <div class="copy"><p>&copy; <span id="year"></span> David Tech and Design. All rights reserved.</p><a href="#home">Back to top ↑</a></div>
 </footer>
 
 <script>
 /* ============ EDIT YOUR DETAILS HERE ============ */
 const CONFIG = {
-  whatsapp: "2348100133172",            // international format, digits only
+  whatsapp: "2348100133172",
   phones: ["08100133172", "08123998568"],
   email: "davidtechanddesigns@gmail.com",
   instagram: "dtd017",
   instagramUrl: "https://instagram.com/dtd017",
-  facebook: "Davud Designs",            // check spelling
-  facebookUrl: "",                      // paste your Facebook page link here when you have it
+  facebook: "Davud Designs",
+  facebookUrl: "",
 };
 
 const SERVICES = [
@@ -227,7 +244,7 @@ const SERVICES = [
    desc:"We design modern, responsive websites that help businesses showcase their services and establish a professional online presence.",
    items:["Business websites","Restaurant and hotel websites","School websites","E-commerce websites","Website redesign","And much more..."]},
   {name:"Graphic Design", icon:'<path d="M12 20l8-8-4-4-8 8v4z"/><path d="M14 6l4 4"/>',
-   desc:"Eye-catching designs that give your brand a clear and professional look.", /* edit this text */
+   desc:"Eye-catching designs that give your brand a clear and professional look.",
    items:["Logos","Flyers and posters","Brand materials"]},
   {name:"Video Editing", icon:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/>',
    desc:"We transform raw footage into engaging videos that communicate your message and capture attention.",
@@ -239,16 +256,12 @@ const SERVICES = [
    desc:"Printing solutions for documents and other suitable materials, with attention to clarity and presentation.", items:[]}
 ];
 
-/* image: leave "" to use an automatic screenshot, or set e.g. "images/dejoe.jpg" */
 const PROJECTS = [
   {title:"De-Joe Hotel & Resort", cat:"Websites", url:"https://dejoehotelresort.unuayonkheafebuameh.workers.dev/", image:"", desc:"Website design project for a hotel and resort."},
   {title:"Castillo Kitchen", cat:"Websites", url:"https://castillo-kitchen-connectt.preciouajosh.workers.dev/", image:"", desc:"Website design project for a restaurant."},
   {title:"Islah Kitchen", cat:"Websites", url:"https://islah-kitchen-web.unuayonkheafebuameh.workers.dev/", image:"", desc:"Website design project for a kitchen business."},
   {title:"MJ Essentials Hub", cat:"Websites", url:"https://mj-essentials-hub.preciouajosh.workers.dev/", image:"", desc:"E-commerce style website design project."},
-  {title:"Pixel Match Studio", cat:"Websites", url:"https://pixel-match-studio-17.lovable.app/", image:"", desc:"Website design project for a creative studio."},
-  /* To add your own: copy a line, set cat to "Graphic Design" or "Video Editing", and set image to your file. Leave url "" for no button. */
-  {title:"Graphic design sample", cat:"Graphic Design", url:"", image:"", desc:"Your design work will appear here."},
-  {title:"Video editing sample", cat:"Video Editing", url:"", image:"", desc:"Your video work will appear here."}
+  {title:"Pixel Match Studio", cat:"Websites", url:"https://pixel-match-studio-17.lovable.app/", image:"", desc:"Website design project for a creative studio."}
 ];
 
 const WHY = [
@@ -258,7 +271,8 @@ const WHY = [
   ["Client-Focused Service","Clear communication and solutions suited to your requirements."]
 ];
 /* ================================================= */
- /* ===== Load live content from Supabase ===== */
+
+/* ===== Load live content from Supabase ===== */
 const SB_URL = "https://fdzumtilumzxdhoeoata.supabase.co";
 const SB_KEY = "sb_publishable_SMfBIcdmnxEdjTIMOQ_3QA_j_ihDk8_";
 const SB_ICONS = {
@@ -280,28 +294,28 @@ async function loadData(){
     if (p.length) PROJECTS.splice(0, PROJECTS.length, ...p.map(r => ({title:r.title, cat:r.category || "Websites", url:r.project_url || "", image:r.image_url || "", desc:r.description || ""})));
     if (s.length) SERVICES.splice(0, SERVICES.length, ...s.map(r => ({name:r.title, icon:SB_ICONS[r.icon] || SB_ICONS.website, desc:r.description || "", items:Array.isArray(r.items) ? r.items : []})));
     c.forEach(r => {
-     if (r.setting_key === "logo_url") { window.SITE_LOGO = String(r.setting_value || ""); return; }
+      if (r.setting_key === "logo_url") { window.SITE_LOGO = String(r.setting_value || ""); return; }
       if (r.setting_key === "logo_show_name") { window.SITE_LOGO_NAME = String(r.setting_value) !== "false"; return; }
       if (!(r.setting_key in CONFIG)) return;
       const v = String(r.setting_value ?? "");
       CONFIG[r.setting_key] = r.setting_key === "phones" ? v.split(",").map(x => x.trim()).filter(Boolean) : v;
     });
-  } catch (e) { document.body.insertAdjacentHTML("afterbegin", '<p style="background:#FEE2E2;color:#7F1D1D;padding:8px;text-align:center">Data error: ' + e.message + '</p>'); }
+  } catch (e) { console.warn("Using built-in content", e); }
 }
 
 async function startSite(){
 
 const $ = id => document.getElementById(id);
 const wa = text => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`;
-const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 // Services + select + footer
-$("serviceGrid").innerHTML = SERVICES.map(s => `
+$("serviceGrid").innerHTML = SERVICES.map((s,i) => `
  <article class="card">
-  <svg viewBox="0 0 24 24" aria-hidden="true">${s.icon}</svg>
+  <div class="top"><span>${String(i+1).padStart(2,"0")}</span><svg viewBox="0 0 24 24" aria-hidden="true">${s.icon}</svg></div>
   <h3>${esc(s.name)}</h3><p>${esc(s.desc)}</p>
-  ${s.items.length ? `<ul>${s.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>` : '<div style="height:20px"></div>'}
-  <a class="btn out sm" href="#contact" data-service="${esc(s.name)}">Request This Service</a>
+  ${s.items.length ? `<ul>${s.items.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+  <a class="ln" href="#contact" data-service="${esc(s.name)}">Request This Service ↗</a>
  </article>`).join("");
 $("fService").innerHTML = '<option value="">Select a service</option>' +
   SERVICES.map(s=>`<option>${esc(s.name)}</option>`).join("") + '<option>Other</option>';
@@ -316,7 +330,7 @@ $("projGrid").innerHTML = PROJECTS.map((p,i) => {
   const img = src
     ? `<img src="${esc(src)}" alt="Screenshot of the ${esc(p.title)} ${p.cat==='Websites'?'website homepage':'project'}" loading="lazy" data-i="${i}">`
     : `<span>Preview coming soon</span>`;
-  const btn = p.url ? `<a class="btn sm" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">View Live Website</a>` : "";
+  const btn = p.url ? `<a class="ln" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">View Live Website ↗</a>` : "";
   return `<article class="proj" data-cat="${esc(p.cat)}"><div class="shot">${img}</div>
    <div class="info"><h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p>${btn}</div></article>`;
 }).join("");
@@ -332,7 +346,7 @@ $("filters").addEventListener("click", e => {
 });
 
 // Why
-$("whyGrid").innerHTML = WHY.map(w => `<div class="card"><h3>${w[0]}</h3><p>${w[1]}</p></div>`).join("");
+$("whyGrid").innerHTML = WHY.map((w,i) => `<div class="card"><div class="top"><span>${String(i+1).padStart(2,"0")}</span></div><h3>${w[0]}</h3><p>${w[1]}</p></div>`).join("");
 
 // Contact list + footer social
 const links = [
@@ -356,9 +370,8 @@ $("form").addEventListener("submit", e => {
   let ok = true;
   for (const k in rules) { const bad = !f[k]; $(rules[k][0]).textContent = bad ? rules[k][1] : ""; if (bad) ok = false; }
   const r = $("result");
-  if (!ok) { r.className = "msg"; r.style.background = "#FEE2E2"; r.style.color = "#7F1D1D"; r.textContent = "Please fix the highlighted fields."; return; }
-  r.removeAttribute("style"); r.className = "msg ok";
-  r.textContent = "Opening WhatsApp with your details. Tap Send there to reach us.";
+  if (!ok) { r.className = "msg bad"; r.textContent = "Please fix the highlighted fields."; return; }
+  r.className = "msg ok"; r.textContent = "Opening WhatsApp with your details. Tap Send there to reach us.";
   window.open(wa(`Hello David Tech and Design,\nName: ${f.Name}\nContact: ${f.Contact}\nService: ${f.Service}\nProject: ${f.Desc}`), "_blank", "noopener,noreferrer");
 });
 
@@ -368,13 +381,21 @@ menu.addEventListener("click", () => { const o = ul.classList.toggle("open"); me
 ul.addEventListener("click", e => { if (e.target.tagName === "A") { ul.classList.remove("open"); menu.setAttribute("aria-expanded", false); } });
 const secs = [...document.querySelectorAll("main section[id]")];
 addEventListener("scroll", () => {
-  const y = scrollY + 100; let cur = "home";
+  const y = scrollY + 120; let cur = "home";
   secs.forEach(s => { if (s.offsetTop <= y) cur = s.id; });
   ul.querySelectorAll("a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + cur));
 }, {passive:true});
-index.html
- }
+$("year").textContent = new Date().getFullYear();
+
+// Logo from the dashboard
+if (window.SITE_LOGO) {
+  const li = $("logoImg");
+  li.onerror = () => { li.hidden = true; $("logoText").hidden = false; };
+  li.src = window.SITE_LOGO; li.hidden = false;
+  if (window.SITE_LOGO_NAME === false) $("logoText").hidden = true;
+}
+}
 loadData().finally(startSite);
 </script>
 </body>
-  </html>
+</html>
